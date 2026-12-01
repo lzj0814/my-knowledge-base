@@ -1,0 +1,52 @@
+site_name: 我的知识库
+site_description: 个人技术笔记、项目文档与求职资料
+site_author: lzj0814
+repo_url: https://github.com/lzj0814/my-knowledge-base
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: 切换深色模式
+    - scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: 切换浅色模式
+
+plugins:
+  - search:
+      lang: zh
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - toc:
+      permalink: true
+
+nav:
+  - 首页: index.md
+  - 使用指南:
+      - 分类与命名规则: guide/naming.md
+      - 更新与检索流程: guide/workflow.md
+  - 技术笔记:
+      - STM32 I2C 踩坑记录: notes/embedded/stm32-i2c.md
+  - 项目文档:
+      - 手势识别边缘部署: projects/gesture-recognition.md
+  - 笔记模板: _templates/note-template.md
